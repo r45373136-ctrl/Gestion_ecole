@@ -1,5 +1,5 @@
 <? session_start(); ?>
-<!-- unset($_SESSION['etudiants']); -->
+<!-- unset($_SESSION['niveaux']); -->
 
 <?php include('dates.php') ?>
 <?php include('menu.php') ?>
