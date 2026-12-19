@@ -27,27 +27,27 @@
         <input type="email" name="email"><br><br>
 
         <label class="text-slate-700 font-medium">Filières</label><br>
-        <select name="id_categorie" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
+        <select name="filiere" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
             <?php foreach ($filieres as $filiere) : ?>
-                <option value="<?= $filiere['code'] ?>">
+                <option value="<?= $filiere['libelle'] ?>">
                     <?= $filiere['libelle'] ?>
                 </option>
             <?php endforeach; ?>
         </select>
 
         <label class="text-slate-700 font-medium">Niveaux</label><br>
-        <select name="id_categorie" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
+        <select name="niveau" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
             <?php foreach ($niveaux as $niveau) : ?>
-                <option value="<?= $niveau['code'] ?>">
+                <option value="<?= $niveau['libelle'] ?>">
                     <?= $niveau['libelle'] ?>
                 </option>
             <?php endforeach; ?>
         </select>
 
         <label class="text-slate-700 font-medium">Classes</label><br>
-        <select name="id_categorie" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
+        <select name="classe" class="border border-sky-200 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-sky-400">
             <?php foreach ($classes as $classe) : ?>
-                <option value="<?= $classe['code'] ?>">
+                <option value="<?= $classe['nom'] ?>">
                     <?= $classe['nom'] ?>
                 </option>
             <?php endforeach; ?>

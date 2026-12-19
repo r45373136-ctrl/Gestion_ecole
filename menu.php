@@ -14,18 +14,30 @@
 
             <ul class="flex flex-wrap justify-center items-center gap-5">
 
-                <li class="bg-white px-5 py-3 rounded-full hover:bg-yellow-200 transition">
+                <li class="bg-white px-5 py-3 rounded-full hover:bg-pink-300 transition">
                     <a href="index.php" class="text-sky-700 font-medium">
                         Liste
                     </a>
                 </li>
 
-                <li class="bg-white px-5 py-3 rounded-full hover:bg-yellow-200 transition">
-                    <a href="ajoutetudiant.php" class="text-sky-700 font-medium">
-                        Ajouter
+                
+                <li class="bg-white px-5 py-3 rounded-full hover:bg-pink-300 transition">
+                    <a href="filiere.php" class="text-sky-700 font-medium">
+                        Filières
                     </a>
                 </li>
-
+                
+                <li class="bg-white px-5 py-3 rounded-full hover:bg-pink-300 transition">
+                    <a href="niveau.php" class="text-sky-700 font-medium">
+                        Niveaux
+                    </a>
+                </li>
+                
+                <li class="bg-white px-5 py-3 rounded-full hover:bg-pink-300 transition">
+                    <a href="classe.php" class="text-sky-700 font-medium">
+                        Classes
+                    </a>
+                </li>
             </ul>
 
         </div>

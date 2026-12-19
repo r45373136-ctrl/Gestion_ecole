@@ -5,17 +5,26 @@ $etudiants =[
     [
         "nom" => "Abdoul",
         "prenom" => "Deme",
-        "email" => "abdoul@gmail.com"
+        "email" => "abdoul@gmail.com",
+        "filiere" => "Génie Logiciel",
+        "niveau" => "Licence 1",
+        "classe" => "GL-L1-A"
     ],
     [
         "nom" => "Fatou",
         "prenom" => "Ndiaye",
-        "email" => "fatou@gmail.com"
+        "email" => "fatou@gmail.com",
+        "filiere" => "Design Graphique",
+        "niveau" => "Licence 2",
+        "classe" => "DG-L1-A"
     ],
     [
         "nom" => "Moussa",
         "prenom" => "Diop",
-        "email" => "moussa@gmail.com"
+        "email" => "moussa@gmail.com",
+        "filiere" => "Réseaux et Systèmes",
+        "niveau" => "Licence 1",
+        "classe" => "RS-L1-A"
     ]
 ];
 

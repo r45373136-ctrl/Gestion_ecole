@@ -1,5 +1,5 @@
 <? session_start(); ?>
-
+<!-- unset($_SESSION['etudiants']); -->
 
 <?php include('dates.php') ?>
 <?php include('menu.php') ?>
@@ -15,6 +15,9 @@ if (isset($_POST['ajouter'])) {
         "nom" => $_POST['nom'],
         "prenom" => $_POST['prenom'],
         "email" => $_POST['email'],
+        "filiere" => $_POST['filiere'],
+        "niveau" => $_POST['niveau'],
+        "classe" => $_POST['classe']
     ];
     $_SESSION['etudiants'][] = $nouveauetudiant;
 }
@@ -32,6 +35,12 @@ if (isset($_POST['ajouter'])) {
 </head>
 
 <body class="bg-white">
+
+    <button class="bg-red-800 px-4 py-2 rounded-lg hover:bg-red-700 transition mt-8 mx-10">
+        <a href="ajoutetudiant.php" class="text-white font-medium">
+            + Ajouter un étudiant
+        </a>
+    </button>
     <table class="w-full border-collapse">
         <thead>
             <tr class="bg-yellow-100 text-sky-900">
@@ -52,21 +61,12 @@ if (isset($_POST['ajouter'])) {
                     <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["nom"] ?></td>
                     <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["prenom"] ?></td>
                     <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["email"] ?></td>
-                    <?php endforeach; ?>
+                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["filiere"] ?></td>
+                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["niveau"] ?></td>
+                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["classe"] ?></td>
 
-            <?php foreach ($filieres as $filiere) : ?>  
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $filiere["libelle"] ?></td>      
-            <?php endforeach; ?>
-            
-            <?php foreach ($niveaux as $niveau) : ?>  
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $niveau["libelle"] ?></td>      
-            <?php endforeach; ?>
-
-            <?php foreach ($classes as $classe) : ?>  
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $classe["nom"] ?></td>      
-            <?php endforeach; ?>
-            
                 </tr>
+            <?php endforeach; ?>
         </tbody>
     </table>
 
