@@ -17,19 +17,23 @@
 
 <body class="bg-pink-50">
 
-    <form action="filiere.php" method="POST">
+    <form action="filiere.php" method="POST" class="bg-white rounded-2xl p-6 shadow-lg w-[350px] max-w-[90%] mx-auto mt-12">
+
+        <h2 class="text-2xl font-bold text-red-800 text-center mb-2">
+            Nouvelle filière
+        </h2>
         <label class="text-slate-700 font-medium">Code</label><br>
-        <input type="text" name="code"><br><br>
+        <input type=" text" name="code" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Nom filière</label><br>
-        <input type="text" name="libelle"><br><br>
+        <input type="text" name="libelle" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Responsable filière</label><br>
-        <input type="text" name="responsable"><br><br>
+        <input type="text" name="responsable" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
 
         <button type="submit" name="ajouter"
-            class="rounded-full w-full bg-sky-500 hover:bg-sky-500 text-sky-900 font-semibold p-3 transition">
+            class="rounded-full w-full bg-red-800 hover:bg-red-700 text-white font-semibold p-3 transition">
             Envoyer
         </button>
 

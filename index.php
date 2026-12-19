@@ -41,15 +41,16 @@ if (isset($_POST['ajouter'])) {
             + Ajouter un étudiant
         </a>
     </button>
-    <table class="w-full border-collapse">
+    <div class="mt-8 mx-10">
+        <table class="w-full border-collapse">
         <thead>
-            <tr class="bg-yellow-100 text-sky-900">
-                <th class="border border-pink-200 p-4">Nom</th>
-                <th class="border border-pink-200 p-4">Prénom</th>
-                <th class="border border-pink-200 p-4">Email</th>
-                <th class="border border-pink-200 p-4">Filières</th>
-                <th class="border border-pink-200 p-4">Niveaux</th>
-                <th class="border border-pink-200 p-4">Classes</th>
+            <tr class="bg-white text-red-800">
+                <th class="border border-red-200 p-4">Nom</th>
+                <th class="border border-red-200 p-4">Prénom</th>
+                <th class="border border-red-200 p-4">Email</th>
+                <th class="border border-red-200 p-4">Filières</th>
+                <th class="border border-red-200 p-4">Niveaux</th>
+                <th class="border border-red-200 p-4">Classes</th>
 
             </tr>
 
@@ -58,17 +59,18 @@ if (isset($_POST['ajouter'])) {
 
             <?php foreach ($_SESSION['etudiants'] as $etudiant) : ?>
                 <tr>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["nom"] ?></td>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["prenom"] ?></td>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["email"] ?></td>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["filiere"] ?></td>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["niveau"] ?></td>
-                    <td class="border border-sky-100 p-3 text-center"><?php echo $etudiant["classe"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["nom"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["prenom"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["email"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["filiere"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["niveau"] ?></td>
+                    <td class="border border-red-200 p-3 text-center"><?php echo $etudiant["classe"] ?></td>
 
                 </tr>
             <?php endforeach; ?>
         </tbody>
     </table>
+    </div>
 
 
 
