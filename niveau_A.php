@@ -23,10 +23,16 @@
             Ajouter un niveau
         </h2>
         <label class="text-slate-700 font-medium">Code</label><br>
-        <input type=" text" name="code" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
+        <input type=" text" name="code" pattern="[A-Z0-9]{2,10}"
+            title="Le code doit contenir entre 2 et 10 caractères : majuscules et chiffres."
+            placeholder="Ex : L1"
+            class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Nom du niveau</label><br>
-        <input type="text" name="libelle" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
+        <input type="text" name="libelle" pattern="[a-zA-ZÀ-ÿ\s-]{2,30}"
+            title="Le nom du niveau doit contenir uniquement des lettres, des espaces et des tirets."
+            placeholder="Ex : Première année"
+            class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
 
         <button type="submit" name="ajouter"

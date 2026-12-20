@@ -22,13 +22,22 @@
             Nouveau étudiant
         </h2>
         <label class="text-slate-700 font-medium">Nom</label><br>
-        <input type="text" name="nom" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
+        <input type="text" name="nom" pattern="[a-zA-ZÀ-ÿ ]+"
+            title="Le nom doit contenir uniquement des lettres et des espaces."
+            placeholder="Ex : Ndiaye"
+            class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Prénom</label><br>
-        <input type="text" name="prenom" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
+        <input type="text" name="prenom" pattern="[a-zA-ZÀ-ÿ ]+"
+            title="Le prénom doit contenir uniquement des lettres et des espaces."
+            placeholder="Ex : Rokhaya"
+            class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Email</label><br>
-        <input type="email" name="email" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
+        <input type="email" name="email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+            title="Veuillez saisir une adresse email valide."
+            placeholder="Ex : exemple@gmail.com"
+            class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-4 outline-none focus:border-red-800"><br><br>
 
         <label class="text-slate-700 font-medium">Filières</label><br>
         <select name="filiere" class="border border-red-800 rounded-lg w-full p-2 mt-1 mb-6 outline-none focus:border-red-800">
